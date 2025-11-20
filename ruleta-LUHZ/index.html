@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ruleta Rusa - Dos Jugadores</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <section class="game">
+      <header class="game__header">
+        <div class="game__title">
+          <h1>Ruleta Rusa</h1>
+          <p>Turnos alternados, 1 bala en 6 cámaras.</p>
+        </div>
+        <div class="game__info">
+          <div class="info__item">
+            <span class="info__label">Jugador actual</span>
+            <span id="current-player" class="info__value">Jugador 1</span>
+          </div>
+          <div class="info__item">
+            <span class="info__label">Turno</span>
+            <span id="turn-counter" class="info__value">1</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="status">
+        <p id="status-message" class="status__message status__message--neutral">Listo para jugar</p>
+      </section>
+
+      <section class="controls">
+        <button id="shoot-btn" class="btn btn--primary">Disparar</button>
+        <button id="reset-btn" class="btn btn--ghost">Reiniciar juego</button>
+      </section>
+
+      <div class="cylinder">
+        <div class="cylinder__slot" data-slot="1"></div>
+        <div class="cylinder__slot" data-slot="2"></div>
+        <div class="cylinder__slot" data-slot="3"></div>
+        <div class="cylinder__slot" data-slot="4"></div>
+        <div class="cylinder__slot" data-slot="5"></div>
+        <div class="cylinder__slot" data-slot="6"></div>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
